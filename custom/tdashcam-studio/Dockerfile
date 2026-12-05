@@ -1,4 +1,4 @@
-FROM dupengcheng66666/tdashcam-studio:1.1.23@sha256:ebe5e8182bcb1c9ccc5f555a09751b2c755a22816502df912d5ff7df4a3fb23d
+FROM dupengcheng66666/tdashcam-studio:1.2.0@sha256:b843910d912bc50dba42cbf1a6b493fb74d5e5f023fe0eed4e06c08f415b78bf
 
 COPY default.conf /etc/nginx/conf.d/default.conf
 COPY configure-server-mode.js /usr/share/nginx/configure-server-mode.js
