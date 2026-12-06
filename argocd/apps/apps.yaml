@@ -192,10 +192,10 @@ projects:
     - repo: values_repo
       ref: values
     - repoURL: https://percona.github.io/percona-helm-charts/
-      targetRevision: 3.1.0
+      targetRevision: 3.1.1
       chart: pg-operator
     - repoURL: https://percona.github.io/percona-helm-charts/
-      targetRevision: 3.1.0
+      targetRevision: 3.1.1
       chart: pg-db
       helm:
         valueFiles:
