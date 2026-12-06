@@ -117,7 +117,7 @@ projects:
         valueFiles:
         - $values/helm/monitoring/victoriametrics/values-prometheus-operator-crds.yaml
     - repoURL: https://victoriametrics.github.io/helm-charts
-      targetRevision: 0.68.2
+      targetRevision: 0.69.0
       chart: victoria-metrics-operator
       helm:
         releaseName: victoriametrics-operator
