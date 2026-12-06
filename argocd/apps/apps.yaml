@@ -275,7 +275,7 @@ projects:
     - repo: values_repo
       ref: values
     - repoURL: https://we-promise.github.io/sure
-      targetRevision: 0.7.6
+      targetRevision: 0.7.7
       chart: sure
       helm:
         valueFiles:
