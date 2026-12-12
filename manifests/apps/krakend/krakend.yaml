@@ -27,7 +27,7 @@ spec:
           name: config-krakend
       containers:
       - name: krakend
-        image: krakend:3.0.6
+        image: krakend:3.0.7
         imagePullPolicy: IfNotPresent
         volumeMounts:
         - name: config-krakend
