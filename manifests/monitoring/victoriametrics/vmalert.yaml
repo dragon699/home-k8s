@@ -7,7 +7,7 @@ metadata:
 spec:
   image:
     repository: victoriametrics/vmalert
-    tag: v1.157.0
+    tag: v1.158.0
   selectAllByDefault: true
   evaluationInterval: 30s
   datasource:
