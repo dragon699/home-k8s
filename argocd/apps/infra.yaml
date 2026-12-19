@@ -176,7 +176,7 @@ projects:
     - repo: values_repo
       ref: values
     - repoURL: https://docs.renovatebot.com/helm-charts
-      targetRevision: 47.13.2
+      targetRevision: 47.38.3
       chart: renovate
       helm:
         valueFiles:
