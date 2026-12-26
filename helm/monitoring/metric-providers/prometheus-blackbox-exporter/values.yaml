@@ -4,7 +4,7 @@ fullnameOverride: prometheus-blackbox-exporter
 image:
   registry: quay.io
   repository: prometheus/blackbox-exporter
-  tag: v0.29.1
+  tag: v0.30.0
 
 resources:
   requests:
