@@ -24,7 +24,7 @@ spec:
       restartPolicy: Always
       containers:
       - name: llama-server
-        image: ghcr.io/ggml-org/llama.cpp:server@sha256:274fd90110965ee3c3bf519894745d139eb537c2ea045225c86a9fec8601a21c
+        image: ghcr.io/ggml-org/llama.cpp:server@sha256:0bdbfe8a95b3dfb83830697b688eaf14dbd2ca890eab3eb88626d7d42e28d1e9
         imagePullPolicy: IfNotPresent
         args:
         - "--embeddings"
